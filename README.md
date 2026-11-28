@@ -14,6 +14,6 @@ source "$HOME/scripts/std_ascii.sh"
 ```
 
 4- Por fim, execute: 
-```source .bashrc``` 
+```source ~/.bashrc``` 
 
 5- Novas artes ascii podem ser adicionadas a pasta **"ascii_arts"** (dentro da pasta scripts). As artes são sorteadas.
