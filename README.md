@@ -1,6 +1,6 @@
 # ascii-on-PTY
 
-1- Adicione a pasta scripts para o seu **home**  
+1- Mova a pasta scripts para o seu **home**  
 
 2- Na pasta scripts, execute: 
 ```bash
