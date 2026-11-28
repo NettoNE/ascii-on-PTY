@@ -4,7 +4,7 @@
 
 2- Na pasta scripts, execute: 
 ```bash
-sudo chmod +x scripts/std_ascii.sh
+sudo chmod +x std_ascii.sh
 ```
 
 3- Adicione ao seu **.bashrc**: 
